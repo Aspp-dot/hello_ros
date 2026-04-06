@@ -1,0 +1,2 @@
+hello_ros
+-DCATKIN_DEVEL_PREFIX=/home/spp/catkin_ws/devel -DCMAKE_INSTALL_PREFIX=/home/spp/catkin_ws/install -G Unix Makefiles

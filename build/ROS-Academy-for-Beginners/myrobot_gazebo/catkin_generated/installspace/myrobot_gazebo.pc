@@ -1,0 +1,8 @@
+prefix=/home/spp/catkin_ws/install
+
+Name: myrobot_gazebo
+Description: Description of myrobot_gazebo
+Version: 0.0.1
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
